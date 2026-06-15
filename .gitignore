@@ -1,0 +1,10 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Database (Keep personal data local)
+focus_data.db
+
+# Python Cache
+__pycache__/
+*.pyc

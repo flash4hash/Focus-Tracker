@@ -1,0 +1,46 @@
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 40px auto;
+    max-width: 800px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    background-color: #1e1e1e;
+    color: #bb86fc; /* A subtle purple accent */
+}
+
+.shield-btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.shield-btn.active {
+    background-color: #cf6679; /* A soft, warning red */
+    color: #121212;
+    box-shadow: 0 0 10px #cf667977;
+}
+
+.shield-btn.inactive {
+    background-color: #333333;
+    color: #aaaaaa;
+}

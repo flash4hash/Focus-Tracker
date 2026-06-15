@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stealth Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Digital Control Dashboard</h1>
+    <p>Today's Screen Time Counter</p>
+
+    <form action="/toggle_shield" method="POST">
+        {% if shield_active %}
+            <button type="submit" class="shield-btn active">
+                SHIELD ON: Explicit Sites Blocked
+            </button>
+        {% else %}
+            <button type="submit" class="shield-btn inactive">
+                SHIELD OFF: Unrestricted
+            </button>
+        {% endif %}
+    </form>
+
+    <table>
+        <tr>
+            <th>Application / Website</th>
+            <th>Total Time Today</th>
+        </tr>
+        {% for log in logs %}
+        <tr>
+            <td>{{ log[0] }}</td> <td><strong>{{ log[1] }}</strong></td> </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
